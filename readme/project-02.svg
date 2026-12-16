@@ -1,24 +1,24 @@
 <svg width="430" height="175" viewBox="0 0 430 175" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="1" y="1" width="428" height="173" rx="4" fill="#17231F" stroke="#34463B" stroke-width="1"/>
-  <rect x="1" y="1" width="4" height="173" rx="2" fill="#386C52"/>
-  <path d="M6 2 H424" stroke="#386C52" stroke-width="1.5" stroke-dasharray="42 376">
+  <rect x="1" y="1" width="428" height="173" rx="4" fill="#101A2B" stroke="#283952" stroke-width="1"/>
+  <rect x="1" y="1" width="4" height="173" rx="2" fill="#F2C94C"/>
+  <path d="M6 2 H424" stroke="#F2C94C" stroke-width="1.5" stroke-dasharray="42 376">
     <animate attributeName="stroke-dashoffset" values="0;-418" dur="4.8s" repeatCount="indefinite"/>
   </path>
 
-  <text x="22" y="28" fill="#386C52" font-family="'Courier New', Consolas, monospace" font-size="10.5" font-weight="700">MISSION 02  /  AUTOMATION · API</text>
+  <text x="22" y="28" fill="#F2C94C" font-family="'Courier New', Consolas, monospace" font-size="10.5" font-weight="700">CASE FILE 02  /  AUTOMATION · API</text>
 
-  <text x="22" y="58" fill="#F3F4E8" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700">Placement Monitor (notifyme)</text>
-  <text x="22" y="84" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">24/7 university placement portal scraper with</text>
-  <text x="22" y="102" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">Google Calendar deadline sync &amp; alerts.</text>
+  <text x="22" y="58" fill="#F3F6FC" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700">Placement Monitor (notifyme)</text>
+  <text x="22" y="84" fill="#9CAEC5" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">24/7 university placement portal scraper with</text>
+  <text x="22" y="102" fill="#9CAEC5" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">Google Calendar deadline sync &amp; alerts.</text>
 
-  <g transform="translate(356, 69)"><path d="M4 28 H13 L19 14 L27 40 L34 21 L40 28 H49" fill="none" stroke="#386C52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 45 H49" stroke="#526A5A" stroke-width="1"/></g>
+  <g transform="translate(356, 69)"><path d="M4 28 H13 L19 14 L27 40 L34 21 L40 28 H49" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 45 H49" stroke="#465B74" stroke-width="1"/></g>
 
-  <rect x="22" y="130" width="59.2" height="24" rx="4" fill="#101A17" stroke="#34463B" stroke-width="1"/>
-  <text x="51.6" y="146" text-anchor="middle" fill="#F3F4E8" font-family="'Courier New', Consolas, monospace" font-size="10.5">Python</text>
-  <rect x="89.2" y="130" width="88" height="24" rx="4" fill="#101A17" stroke="#34463B" stroke-width="1"/>
-  <text x="133.2" y="146" text-anchor="middle" fill="#F3F4E8" font-family="'Courier New', Consolas, monospace" font-size="10.5">Playwright</text>
-  <rect x="185.2" y="130" width="80.8" height="24" rx="4" fill="#101A17" stroke="#34463B" stroke-width="1"/>
-  <text x="225.6" y="146" text-anchor="middle" fill="#F3F4E8" font-family="'Courier New', Consolas, monospace" font-size="10.5">OAuth 2.0</text>
-  <rect x="274" y="130" width="59.2" height="24" rx="4" fill="#101A17" stroke="#34463B" stroke-width="1"/>
-  <text x="303.6" y="146" text-anchor="middle" fill="#F3F4E8" font-family="'Courier New', Consolas, monospace" font-size="10.5">Docker</text>
+  <rect x="22" y="130" width="59.2" height="24" rx="4" fill="#080D18" stroke="#283952" stroke-width="1"/>
+  <text x="51.6" y="146" text-anchor="middle" fill="#F3F6FC" font-family="'Courier New', Consolas, monospace" font-size="10.5">Python</text>
+  <rect x="89.2" y="130" width="88" height="24" rx="4" fill="#080D18" stroke="#283952" stroke-width="1"/>
+  <text x="133.2" y="146" text-anchor="middle" fill="#F3F6FC" font-family="'Courier New', Consolas, monospace" font-size="10.5">Playwright</text>
+  <rect x="185.2" y="130" width="80.8" height="24" rx="4" fill="#080D18" stroke="#283952" stroke-width="1"/>
+  <text x="225.6" y="146" text-anchor="middle" fill="#F3F6FC" font-family="'Courier New', Consolas, monospace" font-size="10.5">OAuth 2.0</text>
+  <rect x="274" y="130" width="59.2" height="24" rx="4" fill="#080D18" stroke="#283952" stroke-width="1"/>
+  <text x="303.6" y="146" text-anchor="middle" fill="#F3F6FC" font-family="'Courier New', Consolas, monospace" font-size="10.5">Docker</text>
 </svg>

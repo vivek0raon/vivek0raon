@@ -1,22 +1,22 @@
 <svg width="430" height="175" viewBox="0 0 430 175" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="1" y="1" width="428" height="173" rx="4" fill="#17231F" stroke="#34463B" stroke-width="1"/>
-  <rect x="1" y="1" width="4" height="173" rx="2" fill="#C76A45"/>
-  <path d="M6 2 H424" stroke="#C76A45" stroke-width="1.5" stroke-dasharray="42 376">
+  <rect x="1" y="1" width="428" height="173" rx="4" fill="#101A2B" stroke="#283952" stroke-width="1"/>
+  <rect x="1" y="1" width="4" height="173" rx="2" fill="#FFE18A"/>
+  <path d="M6 2 H424" stroke="#FFE18A" stroke-width="1.5" stroke-dasharray="42 376">
     <animate attributeName="stroke-dashoffset" values="0;-418" dur="4.8s" repeatCount="indefinite"/>
   </path>
 
-  <text x="22" y="28" fill="#C76A45" font-family="'Courier New', Consolas, monospace" font-size="10.5" font-weight="700">MISSION 03  /  AI · TRAVEL PLANNING</text>
+  <text x="22" y="28" fill="#FFE18A" font-family="'Courier New', Consolas, monospace" font-size="10.5" font-weight="700">CASE FILE 03  /  AI · TRAVEL PLANNING</text>
 
-  <text x="22" y="58" fill="#F3F4E8" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700">Wayfarer-AI</text>
-  <text x="22" y="84" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">Multi-agent travel planner with guardrails and</text>
-  <text x="22" y="102" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">human-approved plans using LangGraph and MCP.</text>
+  <text x="22" y="58" fill="#F3F6FC" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700">Wayfarer-AI</text>
+  <text x="22" y="84" fill="#9CAEC5" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">Multi-agent travel planner with guardrails and</text>
+  <text x="22" y="102" fill="#9CAEC5" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">human-approved plans using LangGraph and MCP.</text>
 
-  <g transform="translate(356, 69)"><path d="M5 38 C11 34 12 13 23 14 S35 42 46 27" fill="none" stroke="#C76A45" stroke-width="2" stroke-linecap="round"/><circle cx="5" cy="38" r="4" fill="#FF9C7A"/><circle cx="23" cy="14" r="3" fill="#17231F" stroke="#C76A45" stroke-width="2"/><circle cx="46" cy="27" r="4" fill="#B7DE7A"/></g>
+  <g transform="translate(356, 69)"><path d="M5 38 C11 34 12 13 23 14 S35 42 46 27" fill="none" stroke="#FFE18A" stroke-width="2" stroke-linecap="round"/><circle cx="5" cy="38" r="4" fill="#FFE18A"/><circle cx="23" cy="14" r="3" fill="#101A2B" stroke="#FFE18A" stroke-width="2"/><circle cx="46" cy="27" r="4" fill="#F2C94C"/></g>
 
-  <rect x="22" y="130" width="80.8" height="24" rx="4" fill="#101A17" stroke="#34463B" stroke-width="1"/>
-  <text x="62.4" y="146" text-anchor="middle" fill="#F3F4E8" font-family="'Courier New', Consolas, monospace" font-size="10.5">LangGraph</text>
-  <rect x="110.8" y="130" width="52" height="24" rx="4" fill="#101A17" stroke="#34463B" stroke-width="1"/>
-  <text x="136.8" y="146" text-anchor="middle" fill="#F3F4E8" font-family="'Courier New', Consolas, monospace" font-size="10.5">MCP</text>
-  <rect x="170.8" y="130" width="66.4" height="24" rx="4" fill="#101A17" stroke="#34463B" stroke-width="1"/>
-  <text x="204" y="146" text-anchor="middle" fill="#F3F4E8" font-family="'Courier New', Consolas, monospace" font-size="10.5">FastAPI</text>
+  <rect x="22" y="130" width="80.8" height="24" rx="4" fill="#080D18" stroke="#283952" stroke-width="1"/>
+  <text x="62.4" y="146" text-anchor="middle" fill="#F3F6FC" font-family="'Courier New', Consolas, monospace" font-size="10.5">LangGraph</text>
+  <rect x="110.8" y="130" width="52" height="24" rx="4" fill="#080D18" stroke="#283952" stroke-width="1"/>
+  <text x="136.8" y="146" text-anchor="middle" fill="#F3F6FC" font-family="'Courier New', Consolas, monospace" font-size="10.5">MCP</text>
+  <rect x="170.8" y="130" width="66.4" height="24" rx="4" fill="#080D18" stroke="#283952" stroke-width="1"/>
+  <text x="204" y="146" text-anchor="middle" fill="#F3F6FC" font-family="'Courier New', Consolas, monospace" font-size="10.5">FastAPI</text>
 </svg>

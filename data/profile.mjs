@@ -20,17 +20,17 @@ export const profile = {
   arsenal: [
     {
       category: "LANGUAGES",
-      color: "#237E72",
+      color: "#78C9EA",
       items: ["Java", "C++", "Python", "JavaScript", "TypeScript", "SQL"],
     },
     {
       category: "FRONTEND",
-      color: "#386C52",
+      color: "#F2C94C",
       items: ["React", "Next.js", "Tailwind CSS", "Capacitor"],
     },
     {
       category: "BACKEND & DB",
-      color: "#4D63B6",
+      color: "#91A8FF",
       items: [
         "Node.js",
         "Express",
@@ -43,7 +43,7 @@ export const profile = {
     },
     {
       category: "AI & DEVOPS",
-      color: "#C76A45",
+      color: "#FFE18A",
       items: [
         "LangChain",
         "ChromaDB",
@@ -60,7 +60,7 @@ export const profile = {
       id: "01",
       title: "ElderConnect / Nest Life Cura",
       tag: "FULL-STACK · CLOUD",
-      accent: "#237E72",
+      accent: "#78C9EA",
       stack: ["React", "Node.js", "MongoDB", "Socket.io", "AWS EC2"],
       line1: "Eldercare marketplace with role-based dashboards,",
       line2: "Razorpay webhooks, & live Leaflet tracking.",
@@ -70,7 +70,7 @@ export const profile = {
       id: "02",
       title: "Placement Monitor (notifyme)",
       tag: "AUTOMATION · API",
-      accent: "#386C52",
+      accent: "#F2C94C",
       stack: ["Python", "Playwright", "OAuth 2.0", "Docker"],
       line1: "24/7 university placement portal scraper with",
       line2: "Google Calendar deadline sync & alerts.",
@@ -80,7 +80,7 @@ export const profile = {
       id: "03",
       title: "Wayfarer-AI",
       tag: "AI · TRAVEL PLANNING",
-      accent: "#C76A45",
+      accent: "#FFE18A",
       stack: ["LangGraph", "MCP", "FastAPI"],
       line1: "Multi-agent travel planner with guardrails and",
       line2: "human-approved plans using LangGraph and MCP.",
@@ -90,7 +90,7 @@ export const profile = {
       id: "04",
       title: "Chat App",
       tag: "FULL-STACK · REAL-TIME",
-      accent: "#4D63B6",
+      accent: "#91A8FF",
       stack: ["React", "Express", "MongoDB", "Socket.IO"],
       line1: "Full-stack messaging with authentication,",
       line2: "real-time updates and cloud-hosted images.",
@@ -102,7 +102,7 @@ export const profile = {
       metric: "813",
       label: "DSA Problems Solved",
       sub: "Codolio · Verified Profile",
-      color: "#237E72",
+      color: "#78C9EA",
     },
   ],
 };
