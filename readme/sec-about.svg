@@ -6,5 +6,5 @@
     <animate attributeName="stroke-dashoffset" values="0;-178" dur="5s" repeatCount="indefinite"/>
   </path>
   <circle cx="250" cy="25" r="3" fill="#69D9C1"/>
-  <text x="876" y="16" text-anchor="end" fill="#B5C0B4" font-family="'Courier New', Consolas, monospace" font-size="9">FIELD NOTE / ABOUT</text>
+  <text x="876" y="16" text-anchor="end" fill="#B5C0B4" font-family="'Courier New', Consolas, monospace" font-size="10">FIELD NOTE / ABOUT</text>
 </svg>

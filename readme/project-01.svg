@@ -5,11 +5,11 @@
     <animate attributeName="stroke-dashoffset" values="0;-418" dur="4.8s" repeatCount="indefinite"/>
   </path>
 
-  <text x="22" y="28" fill="#237E72" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="700">MISSION 01  /  FULL-STACK · CLOUD</text>
+  <text x="22" y="28" fill="#237E72" font-family="'Courier New', Consolas, monospace" font-size="10.5" font-weight="700">MISSION 01  /  FULL-STACK · CLOUD</text>
 
   <text x="22" y="58" fill="#F3F4E8" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700">ElderConnect / Nest Life Cura</text>
-  <text x="22" y="84" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="11.5">Eldercare marketplace with role-based dashboards,</text>
-  <text x="22" y="102" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="11.5">Razorpay webhooks, &amp; live Leaflet tracking.</text>
+  <text x="22" y="84" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">Eldercare marketplace with role-based dashboards,</text>
+  <text x="22" y="102" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">Razorpay webhooks, &amp; live Leaflet tracking.</text>
 
   <g transform="translate(356, 69)"><path d="M6 38 L24 10 L46 38 M6 38 H46 M24 10 V38" fill="none" stroke="#237E72" stroke-width="1.5"/><circle cx="24" cy="10" r="4" fill="#17231F" stroke="#237E72" stroke-width="2"/><circle cx="6" cy="38" r="4" fill="#237E72"/><circle cx="46" cy="38" r="4" fill="#237E72"/></g>
 

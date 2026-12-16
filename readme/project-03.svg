@@ -5,11 +5,11 @@
     <animate attributeName="stroke-dashoffset" values="0;-418" dur="4.8s" repeatCount="indefinite"/>
   </path>
 
-  <text x="22" y="28" fill="#C76A45" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="700">MISSION 03  /  AI · TRAVEL PLANNING</text>
+  <text x="22" y="28" fill="#C76A45" font-family="'Courier New', Consolas, monospace" font-size="10.5" font-weight="700">MISSION 03  /  AI · TRAVEL PLANNING</text>
 
   <text x="22" y="58" fill="#F3F4E8" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700">Wayfarer-AI</text>
-  <text x="22" y="84" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="11.5">Multi-agent travel planner with guardrails and</text>
-  <text x="22" y="102" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="11.5">human-approved plans using LangGraph and MCP.</text>
+  <text x="22" y="84" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">Multi-agent travel planner with guardrails and</text>
+  <text x="22" y="102" fill="#B5C0B4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="12">human-approved plans using LangGraph and MCP.</text>
 
   <g transform="translate(356, 69)"><path d="M5 38 C11 34 12 13 23 14 S35 42 46 27" fill="none" stroke="#C76A45" stroke-width="2" stroke-linecap="round"/><circle cx="5" cy="38" r="4" fill="#FF9C7A"/><circle cx="23" cy="14" r="3" fill="#17231F" stroke="#C76A45" stroke-width="2"/><circle cx="46" cy="27" r="4" fill="#B7DE7A"/></g>
 
