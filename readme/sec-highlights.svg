@@ -1,5 +1,7 @@
 <svg width="880" height="42" viewBox="0 0 880 42" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="10" width="4" height="22" rx="2" fill="#A78BFA"/>
-  <text x="16" y="27" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" letter-spacing="0.4">HIGHLIGHTS</text>
-  <text x="876" y="26" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12">~/vivek0raon/milestones</text>
+  <text x="2" y="27" fill="#4D63B6" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="700">04</text>
+  <text x="38" y="29" fill="#17251F" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">HIGHLIGHTS</text>
+  <path d="M250 25 H876" stroke="#D6DED4" stroke-width="1"/>
+  <circle cx="250" cy="25" r="3" fill="#4D63B6"/>
+  <text x="876" y="16" text-anchor="end" fill="#58685E" font-family="'Courier New', Consolas, monospace" font-size="9">FIELD NOTE / MILESTONES</text>
 </svg>

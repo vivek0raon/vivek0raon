@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vivekoraon">
-    <img src="readme/hero.svg" width="100%" alt="Vivek Oraon — Full-Stack Engineer & AI Systems Builder" />
+    <img src="readme/hero.svg" width="100%" alt="Vivek Oraon — Field Atlas for Full-Stack Systems and Applied AI" />
   </a>
 </p>
 
@@ -56,10 +56,6 @@
   <a href="mailto:vivekoraon4321@gmail.com">
     <img src="readme/contact-email.svg" width="32%" alt="Email" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vivek0raon&color=22d3ee&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <img src="readme/footer.svg" width="100%" alt="Footer" />
