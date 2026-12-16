@@ -1,6 +1,9 @@
 <svg width="880" height="16" viewBox="0 0 880 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M0 8 H880" stroke="#D6DED4" stroke-width="1"/>
-  <path d="M0 8 H138" stroke="#386C52" stroke-width="2"/>
-  <circle cx="138" cy="8" r="3" fill="#C76A45"/>
-  <circle cx="880" cy="8" r="2" fill="#4D63B6"/>
+  <path d="M0 8 H880" stroke="#34463B" stroke-width="1"/>
+  <path d="M0 8 H138" stroke="#B7DE7A" stroke-width="2"/>
+  <path d="M0 8 H138" stroke="#F3F4E8" stroke-width="1" stroke-dasharray="12 20">
+    <animate attributeName="stroke-dashoffset" values="0;-32" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="138" cy="8" r="3" fill="#FF9C7A"/>
+  <circle cx="880" cy="8" r="2" fill="#A5B6FF"/>
 </svg>

@@ -1,7 +1,7 @@
 <svg width="280" height="64" viewBox="0 0 280 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M0 1 H280 M0 63 H280" stroke="#D6DED4" stroke-width="1"/>
-  <circle cx="15" cy="32" r="4" fill="#386C52"/>
-  <text x="30" y="28" fill="#17251F" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700">LinkedIn</text>
-  <text x="30" y="46" fill="#58685E" font-family="'Courier New', Consolas, monospace" font-size="10">in/vivekoraon</text>
-  <path d="M256 32 H269 M265 28 L269 32 L265 36" fill="none" stroke="#386C52" stroke-width="1.4"/>
+  <path d="M0 1 H280 M0 63 H280" stroke="#34463B" stroke-width="1"/>
+  <circle cx="15" cy="32" r="4" fill="#B7DE7A"/>
+  <text x="30" y="28" fill="#F3F4E8" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700">LinkedIn</text>
+  <text x="30" y="46" fill="#B5C0B4" font-family="'Courier New', Consolas, monospace" font-size="10">in/vivekoraon</text>
+  <path d="M256 32 H269 M265 28 L269 32 L265 36" fill="none" stroke="#B7DE7A" stroke-width="1.4"/>
 </svg>

@@ -6,17 +6,17 @@ const OUT_DIR = path.resolve("readme");
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const THEME = {
-  bg: "#F3F5EF",
-  card: "#FBFCF8",
-  cardAlt: "#E8EEE7",
-  border: "#D6DED4",
-  borderBright: "#AAB9AB",
-  text: "#17251F",
-  muted: "#58685E",
-  cyan: "#237E72",
-  emerald: "#386C52",
-  amber: "#C76A45",
-  violet: "#4D63B6",
+  bg: "#101A17",
+  card: "#17231F",
+  cardAlt: "#202F28",
+  border: "#34463B",
+  borderBright: "#526A5A",
+  text: "#F3F4E8",
+  muted: "#B5C0B4",
+  cyan: "#69D9C1",
+  emerald: "#B7DE7A",
+  amber: "#FF9C7A",
+  violet: "#A5B6FF",
   fontDisplay: "Georgia, 'Times New Roman', serif",
   fontSans: "'Trebuchet MS', 'Segoe UI', sans-serif",
   fontMono: "'Courier New', Consolas, monospace",
@@ -41,13 +41,13 @@ function buildHero() {
 <svg width="880" height="230" viewBox="0 0 880 230" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <pattern id="mapDots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#C9D5C9"/>
+      <circle cx="2" cy="2" r="1" fill="#405349"/>
     </pattern>
   </defs>
 
   <rect width="880" height="230" rx="4" fill="${THEME.bg}" stroke="${THEME.border}"/>
-  <path d="M0 204 C140 178 215 225 348 197 S537 176 653 203 787 224 880 188" fill="none" stroke="#E1E8DE" stroke-width="1"/>
-  <path d="M0 214 C136 188 230 236 360 207 S540 188 660 214 793 235 880 200" fill="none" stroke="#E1E8DE" stroke-width="1"/>
+  <path d="M0 204 C140 178 215 225 348 197 S537 176 653 203 787 224 880 188" fill="none" stroke="#34463B" stroke-width="1"/>
+  <path d="M0 214 C136 188 230 236 360 207 S540 188 660 214 793 235 880 200" fill="none" stroke="#34463B" stroke-width="1"/>
   <rect x="0" y="0" width="880" height="230" fill="url(#mapDots)" opacity="0.4"/>
   <path d="M0 0 H880" stroke="${THEME.emerald}" stroke-width="5"/>
 
@@ -55,12 +55,23 @@ function buildHero() {
   <text x="36" y="105" fill="${THEME.text}" font-family="${THEME.fontDisplay}" font-size="51" font-weight="700">${esc(profile.name)}</text>
   <path d="M39 119 H112" stroke="${THEME.amber}" stroke-width="3"/>
   <text x="38" y="150" fill="${THEME.text}" font-family="${THEME.fontSans}" font-size="15" font-weight="700">${esc(profile.role)}</text>
-  <text x="38" y="177" fill="${THEME.muted}" font-family="${THEME.fontMono}" font-size="11.5">FULL-STACK SYSTEMS  ·  APPLIED AI  ·  OPEN SOURCE</text>
+  <rect x="32" y="162" width="478" height="42" rx="4" fill="${THEME.card}" stroke="${THEME.border}"/>
+  <text x="46" y="178" fill="${THEME.emerald}" font-family="${THEME.fontMono}" font-size="8.5" font-weight="700">CURRENT FOCUS / DESCRIPTION</text>
+  <text x="46" y="194" fill="${THEME.text}" font-family="${THEME.fontMono}" font-size="10">${esc(profile.about.focus)}</text>
+  <rect x="285" y="184" width="2" height="12" fill="${THEME.amber}">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
   <text x="38" y="211" fill="${THEME.emerald}" font-family="${THEME.fontMono}" font-size="10.5" font-weight="700">RNC / 23°22'N  ·  BIT MESRA / '27</text>
 
   <path d="M540 18 H862 V210 H540 Z" fill="url(#mapDots)" opacity="0.55"/>
   <path d="M568 157 C602 151 604 111 641 112 S685 164 720 143 759 81 798 92 827 128 847 119" fill="none" stroke="${THEME.emerald}" stroke-width="2.5" stroke-linecap="round"/>
   <path d="M568 157 C602 151 604 111 641 112 S685 164 720 143 759 81 798 92 827 128 847 119" fill="none" stroke="${THEME.bg}" stroke-width="1" stroke-dasharray="2 7"/>
+  <path d="M568 157 C602 151 604 111 641 112 S685 164 720 143 759 81 798 92 827 128 847 119" fill="none" stroke="${THEME.emerald}" stroke-width="1" stroke-dasharray="3 18" opacity="0.8">
+    <animate attributeName="stroke-dashoffset" values="0;-42" dur="3.2s" repeatCount="indefinite"/>
+  </path>
+  <circle r="3" fill="${THEME.text}">
+    <animateMotion dur="9s" repeatCount="indefinite" path="M568 157 C602 151 604 111 641 112 S685 164 720 143 759 81 798 92 827 128 847 119"/>
+  </circle>
   <path d="M641 112 C661 77 701 62 740 69 S797 53 830 36" fill="none" stroke="${THEME.amber}" stroke-width="1.5" stroke-dasharray="4 5"/>
   <circle cx="568" cy="157" r="7" fill="${THEME.amber}" stroke="${THEME.bg}" stroke-width="3"/>
   <circle cx="641" cy="112" r="5" fill="${THEME.cyan}" stroke="${THEME.bg}" stroke-width="2"/>
@@ -82,6 +93,9 @@ function buildDivider() {
 <svg width="880" height="16" viewBox="0 0 880 16" fill="none" xmlns="http://www.w3.org/2000/svg">
   <path d="M0 8 H880" stroke="${THEME.border}" stroke-width="1"/>
   <path d="M0 8 H138" stroke="${THEME.emerald}" stroke-width="2"/>
+  <path d="M0 8 H138" stroke="${THEME.text}" stroke-width="1" stroke-dasharray="12 20">
+    <animate attributeName="stroke-dashoffset" values="0;-32" dur="1.8s" repeatCount="indefinite"/>
+  </path>
   <circle cx="138" cy="8" r="3" fill="${THEME.amber}"/>
   <circle cx="880" cy="8" r="2" fill="${THEME.violet}"/>
 </svg>`;
@@ -102,6 +116,9 @@ function buildSectionHeader(label, cmd, accent) {
   <text x="2" y="27" fill="${accent}" font-family="${THEME.fontMono}" font-size="11" font-weight="700">${sectionNumber}</text>
   <text x="38" y="29" fill="${THEME.text}" font-family="${THEME.fontDisplay}" font-size="20" font-weight="700">${esc(label)}</text>
   <path d="M250 25 H876" stroke="${THEME.border}" stroke-width="1"/>
+  <path d="M250 25 H876" stroke="${accent}" stroke-width="1" stroke-dasharray="18 160" opacity="0.75">
+    <animate attributeName="stroke-dashoffset" values="0;-178" dur="5s" repeatCount="indefinite"/>
+  </path>
   <circle cx="250" cy="25" r="3" fill="${accent}"/>
   <text x="876" y="16" text-anchor="end" fill="${THEME.muted}" font-family="${THEME.fontMono}" font-size="9">FIELD NOTE / ${esc(cmd.toUpperCase())}</text>
 </svg>`;
@@ -112,22 +129,33 @@ function buildAbout() {
   const { about } = profile;
   const termLines = about.terminal
     .map((item, idx) => {
-      const y = 52 + idx * 24;
-      return `<text x="505" y="${y}" font-family="${THEME.fontMono}" font-size="11"><tspan fill="${THEME.emerald}" font-weight="700">${esc(item.key.toUpperCase())}</tspan><tspan fill="${THEME.muted}">  /  </tspan><tspan fill="${THEME.text}">${esc(item.value.replace(/\"/g, ""))}</tspan></text>`;
+      const y = 62 + idx * 25;
+      return `<text x="516" y="${y}" font-family="${THEME.fontMono}" font-size="11"><tspan fill="${THEME.emerald}" font-weight="700">"${esc(item.key)}"</tspan><tspan fill="${THEME.muted}">: </tspan><tspan fill="${THEME.text}">${esc(item.value.replace(/\"/g, ""))}</tspan></text>`;
     })
     .join("\n  ");
 
   return `
-<svg width="880" height="150" viewBox="0 0 880 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="1" width="880" height="148" fill="${THEME.card}"/>
-  <path d="M0 1 H880 M0 149 H880 M470 1 V149" stroke="${THEME.border}" stroke-width="1"/>
-  <path d="M0 1 H120" stroke="${THEME.emerald}" stroke-width="3"/>
-  <text x="24" y="35" fill="${THEME.amber}" font-family="${THEME.fontMono}" font-size="10" font-weight="700">ORIGIN / EDUCATION</text>
-  <text x="24" y="62" fill="${THEME.text}" font-family="${THEME.fontDisplay}" font-size="19" font-weight="700">${esc(about.education)}</text>
-  <text x="24" y="101" fill="${THEME.emerald}" font-family="${THEME.fontMono}" font-size="10" font-weight="700">CURRENT BEARING</text>
-  <text x="24" y="123" fill="${THEME.muted}" font-family="${THEME.fontSans}" font-size="13">${esc(about.focus)}</text>
+<svg width="880" height="190" viewBox="0 0 880 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="878" height="188" rx="5" fill="${THEME.card}" stroke="${THEME.border}"/>
+  <rect x="2" y="2" width="876" height="32" rx="4" fill="${THEME.cardAlt}"/>
+  <circle cx="20" cy="18" r="4" fill="${THEME.amber}"/>
+  <circle cx="35" cy="18" r="4" fill="${THEME.emerald}"/>
+  <circle cx="50" cy="18" r="4" fill="${THEME.cyan}"/>
+  <text x="68" y="22" fill="${THEME.text}" font-family="${THEME.fontMono}" font-size="10">vivek@ranchi: ~/profile/about</text>
+  <text x="856" y="22" text-anchor="end" fill="${THEME.muted}" font-family="${THEME.fontMono}" font-size="9">BASH</text>
+  <path d="M490 35 V189" stroke="${THEME.border}" stroke-width="1"/>
 
-  <text x="505" y="27" fill="${THEME.muted}" font-family="${THEME.fontMono}" font-size="9">PERSONAL COORDINATES  /  04 ENTRIES</text>
+  <text x="24" y="58" fill="${THEME.cyan}" font-family="${THEME.fontMono}" font-size="11">$ whoami</text>
+  <text x="24" y="77" fill="${THEME.text}" font-family="${THEME.fontMono}" font-size="11">${esc(profile.role)}</text>
+  <text x="24" y="103" fill="${THEME.cyan}" font-family="${THEME.fontMono}" font-size="11">$ education</text>
+  <text x="24" y="122" fill="${THEME.text}" font-family="${THEME.fontMono}" font-size="11">${esc(about.education)}</text>
+  <text x="24" y="148" fill="${THEME.cyan}" font-family="${THEME.fontMono}" font-size="11">$ focus</text>
+  <text x="24" y="167" fill="${THEME.text}" font-family="${THEME.fontMono}" font-size="11">${esc(about.focus)}</text>
+  <rect x="291" y="156" width="7" height="13" fill="${THEME.emerald}">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="516" y="51" fill="${THEME.muted}" font-family="${THEME.fontMono}" font-size="9">$ cat profile.json</text>
   ${termLines}
 </svg>`;
 }
@@ -187,6 +215,9 @@ function buildProjectCard(p) {
 <svg width="430" height="175" viewBox="0 0 430 175" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect x="1" y="1" width="428" height="173" rx="4" fill="${THEME.card}" stroke="${THEME.border}" stroke-width="1"/>
   <rect x="1" y="1" width="4" height="173" rx="2" fill="${p.accent}"/>
+  <path d="M6 2 H424" stroke="${p.accent}" stroke-width="1.5" stroke-dasharray="42 376">
+    <animate attributeName="stroke-dashoffset" values="0;-418" dur="4.8s" repeatCount="indefinite"/>
+  </path>
 
   <text x="22" y="28" fill="${p.accent}" font-family="${THEME.fontMono}" font-size="9.5" font-weight="700">MISSION ${esc(p.id)}  /  ${esc(p.tag)}</text>
 
@@ -206,6 +237,9 @@ function buildHighlights() {
       return `
   <rect x="0" y="1" width="880" height="108" fill="${THEME.card}"/>
   <path d="M0 1 H880 M0 109 H880" stroke="${THEME.border}" stroke-width="1"/>
+  <path d="M0 1 H880" stroke="${h.color}" stroke-width="1.5" stroke-dasharray="48 220">
+    <animate attributeName="stroke-dashoffset" values="0;-268" dur="6s" repeatCount="indefinite"/>
+  </path>
   <path d="M0 1 H12 V109 H0 Z" fill="${h.color}"/>
   <text x="34" y="73" fill="${h.color}" font-family="${THEME.fontDisplay}" font-size="48" font-weight="700">${esc(h.metric)}</text>
   <path d="M154 24 V86" stroke="${THEME.borderBright}" stroke-width="1"/>
