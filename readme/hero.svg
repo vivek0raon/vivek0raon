@@ -1,0 +1,60 @@
+<svg width="880" height="210" viewBox="0 0 880 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="880" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+    <style>
+      .pulse { animation: pulseAnim 2.2s ease-in-out infinite; }
+      .blink { animation: blinkAnim 1.1s steps(2, start) infinite; }
+      .floatSlow { animation: floatAnim 4.5s ease-in-out infinite; }
+      @keyframes pulseAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blinkAnim { to { visibility: hidden; } }
+      @keyframes floatAnim { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    </style>
+  </defs>
+
+  <rect width="880" height="210" rx="14" fill="url(#heroGrad)" stroke="#334155" stroke-width="1.2"/>
+  <rect width="880" height="210" rx="14" fill="url(#grid)"/>
+  <rect x="0" y="0" width="880" height="3.5" rx="2" fill="url(#accentLine)"/>
+
+  <!-- Status Pill -->
+  <rect x="34" y="26" width="218" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="50" cy="39" r="4.5" fill="#34D399" class="pulse"/>
+  <text x="64" y="43" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">ONLINE · BIT MESRA '27</text>
+
+  <!-- Main Title -->
+  <text x="34" y="106" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">VIVEK ORAON</text>
+  <rect x="346" y="72" width="14" height="36" rx="2" fill="#22D3EE" class="blink"/>
+
+  <!-- Role Subtitle -->
+  <text x="36" y="138" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="15" font-weight="600">&gt; Full-Stack Engineer · AI &amp; Systems Builder</text>
+
+  <!-- Location & Handle -->
+  <text x="36" y="172" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5">Ranchi, India  ·  github.com/vivek0raon  ·  Click to connect on LinkedIn ↗</text>
+
+  <!-- Right Decorative Terminal Graphic (outer group holds position, inner group animates) -->
+  <g transform="translate(650, 34)">
+    <g class="floatSlow">
+      <rect width="194" height="142" rx="10" fill="#0D1422" stroke="#1E293B" stroke-width="1.2"/>
+      <circle cx="18" cy="16" r="4" fill="#EF4444"/>
+      <circle cx="32" cy="16" r="4" fill="#F59E0B"/>
+      <circle cx="46" cy="16" r="4" fill="#10B981"/>
+      <line x1="0" y1="28" x2="194" y2="28" stroke="#1E293B" stroke-width="1"/>
+      <text x="14" y="49" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11">$ whoami</text>
+      <text x="14" y="69" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11">vivek0raon</text>
+      <text x="14" y="91" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11">$ stack --top</text>
+      <text x="14" y="111" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11">Next.js · Node · AI</text>
+      <text x="14" y="131" fill="#FBBF24" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11">status: building</text>
+    </g>
+  </g>
+</svg>

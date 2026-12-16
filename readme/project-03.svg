@@ -1,0 +1,19 @@
+<svg width="430" height="175" viewBox="0 0 430 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="428" height="173" rx="12" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1" y="1" width="428" height="3" rx="1.5" fill="#FBBF24"/>
+
+  <text x="22" y="30" fill="#FBBF24" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">03 · AI · TRAVEL PLANNING</text>
+  <text x="408" y="30" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11">↗</text>
+
+  <text x="22" y="58" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Wayfarer-AI</text>
+  <text x="22" y="84" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Multi-agent travel planner with guardrails and</text>
+  <text x="22" y="103" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">human-approved plans using LangGraph and MCP.</text>
+
+
+  <rect x="22" y="130" width="80.8" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="62.4" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">LangGraph</text>
+  <rect x="110.8" y="130" width="52" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="136.8" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">MCP</text>
+  <rect x="170.8" y="130" width="66.4" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="204" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">FastAPI</text>
+</svg>

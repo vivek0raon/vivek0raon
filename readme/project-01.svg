@@ -1,0 +1,23 @@
+<svg width="430" height="175" viewBox="0 0 430 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="428" height="173" rx="12" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1" y="1" width="428" height="3" rx="1.5" fill="#22D3EE"/>
+
+  <text x="22" y="30" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">01 · FULL-STACK · CLOUD</text>
+  <text x="408" y="30" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11">↗</text>
+
+  <text x="22" y="58" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">ElderConnect / Nest Life Cura</text>
+  <text x="22" y="84" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Eldercare marketplace with role-based dashboards,</text>
+  <text x="22" y="103" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Razorpay webhooks, &amp; live Leaflet tracking.</text>
+
+
+  <rect x="22" y="130" width="52" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="48" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">React</text>
+  <rect x="82" y="130" width="66.4" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="115.2" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">Node.js</text>
+  <rect x="156.4" y="130" width="66.4" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="189.60000000000002" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">MongoDB</text>
+  <rect x="230.8" y="130" width="80.8" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="271.2" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">Socket.io</text>
+  <rect x="319.6" y="130" width="66.4" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="352.8" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">AWS EC2</text>
+</svg>

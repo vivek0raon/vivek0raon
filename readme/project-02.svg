@@ -1,0 +1,21 @@
+<svg width="430" height="175" viewBox="0 0 430 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="428" height="173" rx="12" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1" y="1" width="428" height="3" rx="1.5" fill="#34D399"/>
+
+  <text x="22" y="30" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">02 · AUTOMATION · API</text>
+  <text x="408" y="30" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11">↗</text>
+
+  <text x="22" y="58" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Placement Monitor (notifyme)</text>
+  <text x="22" y="84" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">24/7 university placement portal scraper with</text>
+  <text x="22" y="103" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Google Calendar deadline sync &amp; alerts.</text>
+
+
+  <rect x="22" y="130" width="59.2" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="51.6" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">Python</text>
+  <rect x="89.2" y="130" width="88" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="133.2" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">Playwright</text>
+  <rect x="185.2" y="130" width="80.8" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="225.6" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">OAuth 2.0</text>
+  <rect x="274" y="130" width="59.2" height="24" rx="5" fill="#0B0F17" stroke="#334155" stroke-width="1"/>
+  <text x="303.6" y="146" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5">Docker</text>
+</svg>

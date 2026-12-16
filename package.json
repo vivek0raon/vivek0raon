@@ -1,0 +1,9 @@
+{
+  "name": "vivek0raon-github-profile",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Animated SVG GitHub profile generator for @vivek0raon",
+  "scripts": {
+    "assets": "node scripts/generate-readme-assets.mjs"
+  }
+}

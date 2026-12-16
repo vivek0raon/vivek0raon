@@ -1,0 +1,16 @@
+<svg width="880" height="175" viewBox="0 0 880 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="462" height="173" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="24" y="34" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">EDUCATION</text>
+  <text x="24" y="55" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="600">B.Tech CSE · BIT Mesra (2023–2027)</text>
+
+  <text x="24" y="98" fill="#FBBF24" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">CURRENT FOCUS</text>
+  <text x="24" y="120" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Full-Stack Systems, GenAI &amp; Open Source</text>
+
+  <rect x="480" y="1" width="399" height="173" rx="12" fill="#0D131F" stroke="#334155" stroke-width="1.2"/>
+  <text x="506" y="30" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5">// whoami.json</text>
+  <text x="506" y="58" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12"><tspan fill="#22D3EE">"handle"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;@vivek0raon&quot;</tspan></text>
+  <text x="506" y="82" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12"><tspan fill="#22D3EE">"location"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;Ranchi, Jharkhand&quot;</tspan></text>
+  <text x="506" y="106" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12"><tspan fill="#22D3EE">"dsa_solved"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;813 questions&quot;</tspan></text>
+  <text x="506" y="130" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12"><tspan fill="#22D3EE">"off_keyboard"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">[&quot;Football&quot;, &quot;Open Source&quot;]</tspan></text>
+  <text x="506" y="156" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5">}</text>
+</svg>
